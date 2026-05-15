@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;500&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f8fbff;
+  color: #111;
+}
+
+/* HERO */
+
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0, 20, 70, 0.65), rgba(0, 20, 70, 0.75)),
+    url("https://upload.wikimedia.org/wikipedia/commons/0/0e/Moscow_Montage_2016.png")
+      center/cover no-repeat;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 8%;
+}
+
+nav h2 {
+  color: white;
+  font-family: "Cinzel", serif;
+  font-size: 2rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #d52b1e;
+}
+
+.hero-content {
+  text-align: center;
+  margin-top: 12%;
+  color: white;
+}
+
+.sub {
+  letter-spacing: 3px;
+  font-size: 0.9rem;
+}
+
+.hero h1 {
+  font-family: "Cinzel", serif;
+  font-size: 7rem;
+  margin: 20px 0;
+  text-shadow: 0 0 25px rgba(255, 255, 255, 0.15);
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 16px 42px;
+  background: #d52b1e;
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: 0.4s;
+}
+
+.btn:hover {
+  background: white;
+  color: #0039a6;
+  transform: translateY(-4px);
+}
+
+/* SEÇÕES */
+
+section {
+  padding: 110px 10%;
+}
+
+h2 {
+  text-align: center;
+  font-family: "Cinzel", serif;
+  font-size: 3rem;
+  color: #0039a6;
+  margin-bottom: 30px;
+}
+
+.sobre p {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  line-height: 2;
+  font-size: 1.1rem;
+}
+
+/* CARDS */
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 360px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  transition: 0.5s;
+}
+
+.card:hover {
+  transform: translateY(-18px);
+}
+
+.card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 28px;
+}
+
+.info h3 {
+  color: #0039a6;
+  margin-bottom: 10px;
+}
+
+/* EXPERIÊNCIAS */
+
+.vivencia {
+  background: linear-gradient(135deg, #002868, #001642);
+  color: white;
+  padding: 100px 10%;
+}
+
+.vivencia h2 {
+  color: white;
+}
+
+.texto-exp {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 60px;
+  line-height: 1.8;
+}
+
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.exp-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+  transition: 0.4s;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.exp-card:hover {
+  transform: translateY(-12px);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.exp-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.exp-card h3 {
+  padding: 20px 25px 10px;
+  font-family: "Cinzel", serif;
+  font-size: 1.2rem;
+}
+
+.exp-card p {
+  padding: 0 25px 25px;
+  line-height: 1.7;
+}
+/* FOOTER */
+
+footer {
+  background: #001642;
+  color: white;
+  text-align: center;
+  padding: 35px;
+  font-family: "Cinzel", serif;
+}

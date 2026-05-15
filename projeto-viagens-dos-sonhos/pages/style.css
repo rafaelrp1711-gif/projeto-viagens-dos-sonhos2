@@ -1,0 +1,225 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+
+  font-family: "Poppins", sans-serif;
+
+  background: linear-gradient(135deg, #020617, #0f172a, #1e293b);
+
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  overflow-x: hidden;
+}
+
+/* HEADER */
+
+header {
+  margin-top: 60px;
+
+  animation: aparecer 1.2s ease;
+}
+
+header h1 {
+  font-size: 48px;
+  font-weight: 700;
+
+  background: linear-gradient(to right, #38bdf8, #ffffff);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  margin-bottom: 20px;
+}
+
+/* TEXTO */
+
+p {
+  font-size: 18px;
+
+  color: #cbd5e1;
+
+  margin-bottom: 40px;
+
+  animation: aparecer 1.5s ease;
+}
+
+/* CARD */
+
+.card {
+  width: 700px;
+  height: 420px;
+
+  border-radius: 30px;
+
+  overflow: hidden;
+
+  position: relative;
+
+  backdrop-filter: blur(20px);
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.5),
+    0 0 80px rgba(56, 189, 248, 0.1);
+
+  transition: 0.5s;
+
+  animation: subir 1.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition:
+    opacity 1s ease,
+    transform 8s ease;
+}
+
+.card:hover img {
+  transform: scale(1.08);
+}
+
+/* LINKS */
+
+ul {
+  margin-top: 50px;
+
+  display: flex;
+  gap: 20px;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  padding: 20px;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+
+  color: white;
+
+  padding: 15px 25px;
+
+  border-radius: 15px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  backdrop-filter: blur(10px);
+
+  transition: 0.4s;
+
+  font-weight: 500;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+a:hover {
+  background: #38bdf8;
+
+  color: #0f172a;
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 10px 30px oklch(75.353% 0.13906 232.691 / 0.5);
+}
+
+/* FOOTER */
+
+footer {
+  width: 100%;
+
+  margin-top: 80px;
+
+  padding: 30px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.03);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+  color: #94a3b8;
+
+  backdrop-filter: blur(10px);
+}
+
+/* ANIMAÇÕES */
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes subir {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 32px;
+    padding: 20px;
+  }
+
+  p {
+    padding: 0 20px;
+  }
+
+  .card {
+    width: 90%;
+    height: 300px;
+  }
+
+  ul {
+    gap: 15px;
+  }
+
+  a {
+    padding: 12px 18px;
+    font-size: 14px;
+  }
+}

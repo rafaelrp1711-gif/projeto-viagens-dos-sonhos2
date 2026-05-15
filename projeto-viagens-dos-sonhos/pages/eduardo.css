@@ -1,0 +1,153 @@
+body {
+  background-color: #af1111;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+h1 {
+  color: rgb(255, 196, 0);
+  text-align: center;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 50px;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: 500px;
+  border: 3px solid #f00c0ca8;
+  transition: 0.5s ease;
+  border-radius: 25px;
+}
+h2 {
+  padding: 10px;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+}
+p {
+  padding: 10px;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+}
+
+.card {
+  width: 250px;
+  padding: 20px;
+  margin-left: 400px;
+  border-radius: 10px;
+  background: rgb(88, 25, 25);
+  box-shadow: 0 4px 8px rgb(0, 0, 0);
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+}
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: 500px;
+  border: 3px solid #ff000073;
+  transition: 0.5s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+  background: rgb(248, 8, 8);
+  box-shadow: 0 0 20px rgba(216, 8, 8, 0.5);
+}
+
+.card button {
+  background: #282929b2;
+  color: rgba(167, 167, 167, 0.767);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #929292f5;
+}
+
+.dias {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 3px;
+  border-radius: 200px;
+  margin-right: 50px;
+}
+
+.card {
+  width: 250px;
+  height: 550px;
+  margin-left: 100px;
+  padding: 20px;
+  border-radius: 10px;
+  background: rgba(58, 13, 13, 0.651);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  justify-content: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  transition: 0.5s ease;
+  object-fit: cover;
+}
+
+img:hover {
+  transform: scale(1.05);
+  background: rgb(145, 139, 139);
+  box-shadow: 0 0 20px rgba(58, 56, 56, 0.5);
+}
+
+.card button {
+  background: #000000b0;
+  color: rgba(252, 252, 252, 0.644);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #242525;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  position: relative;
+  top: -680px;
+}
+
+a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #979595f5;
+}
+
+.link {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  border-radius: 50px;
+}
+
+.link a {
+  background: #282929b2;
+  color: rgb(223, 1, 1);
+  padding: 10px 20px;
+  border-radius: 5px;
+}
